@@ -1,0 +1,15 @@
+<div class="info-container">
+  <img [src]="image" [hidden]="isImageHidden" alt="profil" />
+
+  <div><b>שם פרטי:</b> {{ firstName }}</div>
+  <div><b>שם משפחה:</b> {{ lastName }}</div>
+  <div><b>תעודת זהות:</b> {{ idNumber }}</div>
+  <div><b>מספר ילדים:</b> {{ childrenCount }}</div>
+  <div><b>תאריך לידה:</b> {{ birthDate }}</div>
+  <div><b>גיל:</b> {{ calculateAge() }}</div>
+  <div><b>אזרח ישראלי:</b> {{ isIsraeli ? 'כן' : 'לא' }}</div>
+
+  <button (click)=" toggleImage() ">
+    {{ isImageHidden ? 'הצג תמונה' : 'הסתר תמונה' }}
+  </button>
+</div>
